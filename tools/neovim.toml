@@ -1,0 +1,12 @@
+backend = "http:neovim"
+test_version = "0.13.0"
+test_command = "nvim --version"
+url = "https://github.com/neovim/neovim/releases/download/v{{version}}/nvim-{{ os() }}-{{ arch(x64='x86_64') }}.tar.gz"
+strip_components = 1
+bin_path = "bin"
+
+[platforms.windows-x64]
+url = "https://github.com/neovim/neovim/releases/download/v{{version}}/nvim-win64.zip"
+
+[platforms.windows-arm64]
+url = "https://github.com/neovim/neovim/releases/download/v{{version}}/nvim-win-arm64.zip"

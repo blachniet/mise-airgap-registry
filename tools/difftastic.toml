@@ -1,0 +1,13 @@
+backend = "http:difftastic"
+test_version = "0.72.0"
+test_command = "difft --version"
+url = "https://github.com/Wilfred/difftastic/releases/download/{{version}}/difft-{{version}}-{{ arch(x64='x86_64', arm64='aarch64') }}-{{ os(linux='unknown-linux-' ~ libc(), macos='apple-darwin') }}.tar.gz"
+
+[platforms.linux-arm64]
+url = "https://github.com/Wilfred/difftastic/releases/download/{{version}}/difft-{{version}}-aarch64-unknown-linux-gnu.tar.gz"
+
+[platforms.windows-x64]
+url = "https://github.com/Wilfred/difftastic/releases/download/{{version}}/difft-{{version}}-x86_64-pc-windows-msvc.zip"
+
+[platforms.windows-arm64]
+url = "https://github.com/Wilfred/difftastic/releases/download/{{version}}/difft-{{version}}-aarch64-pc-windows-msvc.zip"
