@@ -1,0 +1,10 @@
+backend = "http:mdbook-mermaid"
+test_version = "0.17.1"
+url = "https://github.com/badboy/mdbook-mermaid/releases/download/v{{version}}/mdbook-mermaid-v{{version}}-{{ arch(x64='x86_64', arm64='aarch64') }}-{{ os(linux='unknown-linux-' ~ libc(), macos='apple-darwin') }}.tar.gz"
+unsupported_platforms = ["windows-arm64"]
+
+[platforms.linux-arm64]
+url = "https://github.com/badboy/mdbook-mermaid/releases/download/v{{version}}/mdbook-mermaid-v{{version}}-aarch64-unknown-linux-musl.tar.gz"
+
+[platforms.windows-x64]
+url = "https://github.com/badboy/mdbook-mermaid/releases/download/v{{version}}/mdbook-mermaid-v{{version}}-x86_64-pc-windows-msvc.zip"
