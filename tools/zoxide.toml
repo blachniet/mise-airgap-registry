@@ -1,0 +1,9 @@
+backend = "http:zoxide"
+test_version = "0.11.0"
+url = "https://github.com/ajeetdsouza/zoxide/releases/download/v{{version}}/zoxide-{{version}}-{{ arch(x64='x86_64', arm64='aarch64') }}-{{ os(linux='unknown-linux-musl', macos='apple-darwin') }}.tar.gz"
+
+[platforms.windows-x64]
+url = "https://github.com/ajeetdsouza/zoxide/releases/download/v{{version}}/zoxide-{{version}}-x86_64-pc-windows-msvc.zip"
+
+[platforms.windows-arm64]
+url = "https://github.com/ajeetdsouza/zoxide/releases/download/v{{version}}/zoxide-{{version}}-aarch64-pc-windows-msvc.zip"

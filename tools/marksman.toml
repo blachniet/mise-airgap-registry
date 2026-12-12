@@ -1,0 +1,15 @@
+backend = "http:marksman"
+test_version = "2026-02-08"
+url = "https://github.com/artempyanykh/marksman/releases/download/{{version}}/marksman-{{ os(linux='linux' ~ libc(gnu='', musl='-musl')) }}-{{ arch() }}"
+bin = "marksman"
+unsupported_platforms = ["windows-arm64"]
+
+[platforms.macos-x64]
+url = "https://github.com/artempyanykh/marksman/releases/download/{{version}}/marksman-macos"
+
+[platforms.macos-arm64]
+url = "https://github.com/artempyanykh/marksman/releases/download/{{version}}/marksman-macos"
+
+[platforms.windows-x64]
+url = "https://github.com/artempyanykh/marksman/releases/download/{{version}}/marksman.exe"
+bin = "marksman.exe"

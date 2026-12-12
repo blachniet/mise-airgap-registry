@@ -1,0 +1,5 @@
+backend = "http:tmux"
+test_version = "3.8a"
+test_command = "tmux -V"
+url = "https://github.com/tmux/tmux-builds/releases/download/v{{version}}/tmux-{{version}}-{{ os() }}-{{ arch(x64='x86_64') }}.tar.gz"
+unsupported_platforms = ["windows-x64", "windows-arm64"]

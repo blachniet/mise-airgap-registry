@@ -1,0 +1,13 @@
+backend = "http:tealdeer"
+test_version = "1.9.1"
+test_command = "tldr --version"
+url = "https://github.com/tealdeer-rs/tealdeer/releases/download/v{{version}}/tealdeer-{{ os() }}-{{ arch(x64='x86_64', arm64='aarch64') }}{{ os(linux='-musl', macos='') }}"
+bin = "tldr"
+
+[platforms.windows-x64]
+url = "https://github.com/tealdeer-rs/tealdeer/releases/download/v{{version}}/tealdeer-windows-x86_64-msvc.exe"
+bin = "tldr.exe"
+
+[platforms.windows-arm64]
+url = "https://github.com/tealdeer-rs/tealdeer/releases/download/v{{version}}/tealdeer-windows-aarch64-msvc.exe"
+bin = "tldr.exe"
