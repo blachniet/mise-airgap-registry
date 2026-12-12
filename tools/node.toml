@@ -1,0 +1,16 @@
+backend = "http:node"
+test_version = "26.15.0"
+url = "https://nodejs.org/dist/v{{version}}/node-v{{version}}-{{ os(macos='darwin') }}-{{ arch() }}{{ os(linux=libc(gnu='', musl='-musl'), macos='') }}.tar.xz"
+strip_components = 1
+bin_path = "bin"
+
+[platforms.linux-arm64]
+url = "https://nodejs.org/dist/v{{version}}/node-v{{version}}-linux-arm64.tar.xz"
+
+[platforms.windows-x64]
+url = "https://nodejs.org/dist/v{{version}}/node-v{{version}}-win-x64.zip"
+bin_path = "."
+
+[platforms.windows-arm64]
+url = "https://nodejs.org/dist/v{{version}}/node-v{{version}}-win-arm64.zip"
+bin_path = "."

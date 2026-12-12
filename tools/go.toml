@@ -1,0 +1,12 @@
+backend = "http:go"
+test_version = "1.27.5"
+test_command = "go version"
+url = "https://dl.google.com/go/go{{version}}.{{ os(macos='darwin') }}-{{ arch(x64='amd64') }}.tar.gz"
+strip_components = 1
+bin_path = "bin"
+
+[platforms.windows-x64]
+url = "https://dl.google.com/go/go{{version}}.windows-amd64.zip"
+
+[platforms.windows-arm64]
+url = "https://dl.google.com/go/go{{version}}.windows-arm64.zip"
