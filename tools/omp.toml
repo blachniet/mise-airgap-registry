@@ -1,0 +1,12 @@
+backend = "http:omp"
+test_version = "19.5.1"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v{{version}}/omp-{{ os(macos='darwin', linux='linux' ~ libc(gnu='', musl='-musl')) }}-{{ arch() }}"
+bin = "omp"
+
+[platforms.windows-x64]
+url = "https://github.com/can1357/oh-my-pi/releases/download/v{{version}}/omp-windows-x64.exe"
+bin = "omp.exe"
+
+[platforms.windows-arm64]
+url = "https://github.com/can1357/oh-my-pi/releases/download/v{{version}}/omp-windows-arm64.exe"
+bin = "omp.exe"
