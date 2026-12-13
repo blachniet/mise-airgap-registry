@@ -1,0 +1,10 @@
+backend = "http:caddy"
+test_version = "2.11.9"
+test_command = "caddy version"
+url = "https://github.com/caddyserver/caddy/releases/download/v{{version}}/caddy_{{version}}_{{ os(macos='mac') }}_{{ arch(x64='amd64') }}.tar.gz"
+
+[platforms.windows-x64]
+url = "https://github.com/caddyserver/caddy/releases/download/v{{version}}/caddy_{{version}}_windows_amd64.zip"
+
+[platforms.windows-arm64]
+url = "https://github.com/caddyserver/caddy/releases/download/v{{version}}/caddy_{{version}}_windows_arm64.zip"
