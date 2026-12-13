@@ -1,0 +1,5 @@
+backend = "http:etcd"
+test_version = "3.7.4"
+url = "https://github.com/etcd-io/etcd/releases/download/v{{version}}/etcd-v{{version}}-{{ os(macos='darwin') }}-{{ arch(x64='amd64') }}.{{ os(linux='tar.gz', macos='zip', windows='zip') }}"
+strip_components = 1
+unsupported_platforms = ["windows-arm64"]
