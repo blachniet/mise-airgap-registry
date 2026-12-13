@@ -1,0 +1,9 @@
+backend = "http:hwatch"
+test_version = "0.4.2"
+url = "https://github.com/blacknon/hwatch/releases/download/{{version}}/hwatch-{{version}}.{{ arch(x64='x86_64', arm64='aarch64') }}-{{ os(linux='unknown-linux-musl', macos='apple-darwin') }}.tar.gz"
+bin_path = "bin"
+unsupported_platforms = ["windows-arm64"]
+
+[platforms.windows-x64]
+url = "https://github.com/blacknon/hwatch/releases/download/{{version}}/hwatch-{{version}}.x86_64-pc-windows-msvc.zip"
+bin_path = "target/x86_64-pc-windows-msvc/release"
