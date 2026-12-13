@@ -1,0 +1,5 @@
+backend = "http:7zip"
+test_version = "26.06"
+test_command = "7zz i"
+url = "https://github.com/ip7z/7zip/releases/download/{{version}}/7z{{ version | replace(from='.', to='') }}-{{ os(linux='linux-' ~ arch(), macos='mac') }}.tar.xz"
+unsupported_platforms = ["windows-x64", "windows-arm64"]
