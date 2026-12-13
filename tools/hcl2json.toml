@@ -1,0 +1,12 @@
+backend = "http:hcl2json"
+test_version = "0.6.9"
+url = "https://github.com/tmccombs/hcl2json/releases/download/v{{version}}/hcl2json_{{ os(macos='darwin') }}_{{ arch(x64='amd64') }}"
+bin = "hcl2json"
+
+[platforms.windows-x64]
+url = "https://github.com/tmccombs/hcl2json/releases/download/v{{version}}/hcl2json_windows_amd64.exe"
+bin = "hcl2json.exe"
+
+[platforms.windows-arm64]
+url = "https://github.com/tmccombs/hcl2json/releases/download/v{{version}}/hcl2json_windows_arm64.exe"
+bin = "hcl2json.exe"

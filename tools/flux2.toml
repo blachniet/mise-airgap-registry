@@ -1,0 +1,4 @@
+backend = "http:flux2"
+test_version = "2.10.2"
+test_command = "flux version --client"
+url = "https://github.com/fluxcd/flux2/releases/download/v{{version}}/flux_{{version}}_{{ os(macos='darwin') }}_{{ arch(x64='amd64') }}.{{ os(linux='tar.gz', macos='tar.gz', windows='zip') }}"

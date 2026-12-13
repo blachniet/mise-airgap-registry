@@ -1,0 +1,10 @@
+backend = "http:crossplane"
+test_version = "2.5.0"
+test_command = "crossplane version --client"
+url = "https://cli.crossplane.io/stable/v{{version}}/bin/{{ os(macos='darwin') }}_{{ arch(x64='amd64') }}/crossplane"
+bin = "crossplane"
+unsupported_platforms = ["windows-arm64"]
+
+[platforms.windows-x64]
+url = "https://cli.crossplane.io/stable/v{{version}}/bin/windows_amd64/crossplane.exe"
+bin = "crossplane.exe"
