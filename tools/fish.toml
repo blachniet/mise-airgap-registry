@@ -1,0 +1,14 @@
+backend = "http:fish"
+test_version = "4.9.3"
+url = "https://github.com/fish-shell/fish-shell/releases/download/{{version}}/fish-{{version}}-linux-{{ arch(x64='x86_64', arm64='aarch64') }}.tar.xz"
+unsupported_platforms = ["windows-x64", "windows-arm64"]
+
+[platforms.macos-x64]
+url = "https://github.com/fish-shell/fish-shell/releases/download/{{version}}/fish-{{version}}.app.zip"
+strip_components = 1
+bin_path = "Contents/Resources/base/usr/local/bin"
+
+[platforms.macos-arm64]
+url = "https://github.com/fish-shell/fish-shell/releases/download/{{version}}/fish-{{version}}.app.zip"
+strip_components = 1
+bin_path = "Contents/Resources/base/usr/local/bin"
