@@ -1,0 +1,8 @@
+backend = "http:rage"
+test_version = "0.13.0"
+url = "https://github.com/str4d/rage/releases/download/v{{version}}/rage-v{{version}}-{{ arch(x64='x86_64') }}-{{ os(macos='darwin') }}.tar.gz"
+strip_components = 1
+unsupported_platforms = ["windows-arm64"]
+
+[platforms.windows-x64]
+url = "https://github.com/str4d/rage/releases/download/v{{version}}/rage-v{{version}}-x86_64-windows.zip"
