@@ -1,0 +1,12 @@
+backend = "http:bazel"
+test_version = "9.3.3"
+url = "https://github.com/bazelbuild/bazel/releases/download/{{version}}/bazel-{{version}}-{{ os(macos='darwin') }}-{{ arch(x64='x86_64') }}"
+bin = "bazel"
+
+[platforms.windows-x64]
+url = "https://github.com/bazelbuild/bazel/releases/download/{{version}}/bazel-{{version}}-windows-x86_64.exe"
+bin = "bazel.exe"
+
+[platforms.windows-arm64]
+url = "https://github.com/bazelbuild/bazel/releases/download/{{version}}/bazel-{{version}}-windows-arm64.exe"
+bin = "bazel.exe"
